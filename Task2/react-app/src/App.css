@@ -1,0 +1,116 @@
+/* ---------- Global ---------- */
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background-color: #eef2f7;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 28px;
+  color: #1f2937;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #374151;
+  font-size: 18px;
+}
+
+/* ---------- Form Grid ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+/* ---------- Inputs ---------- */
+input,
+select {
+  padding: 11px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px #2563eb;
+}
+
+/* ---------- Utilities ---------- */
+.full {
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+/* ---------- Buttons ---------- */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button.danger {
+  background-color: #dc2626;
+}
+
+button.danger:hover {
+  background-color: #b91c1c;
+}
+
+/* ---------- Response Box ---------- */
+pre {
+  background-color: #0f172a;
+  color: #22c55e;
+  padding: 16px;
+  border-radius: 8px;
+  max-height: 320px;
+  overflow-y: auto;
+  font-size: 13px;
+}
+
+.patient-row {
+  padding: 8px 0;
+  font-size: 14px;
+  color: #111827;
+}
